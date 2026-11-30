@@ -21,8 +21,15 @@ export const TAGLINE =
 export const AVAILABILITY =
   "Available now · Sunshine Coast, QLD · Australian citizen";
 
-/** Her photo in /public. The JSON-LD `image` will reuse it. */
+/** Her full-size photo in /public, for the JSON-LD `image` (search engines want a large one). */
 export const PORTRAIT_SRC = "/portfolio-photo.avif";
+
+/**
+ * A 192 px wide copy for the 64 px sidebar portrait (3× for sharp phone
+ * screens). Next.js serves the full-size AVIF as it is instead of shrinking
+ * it, so the page needs its own small file.
+ */
+export const PORTRAIT_SMALL_SRC = "/portfolio-photo-small.avif";
 
 export const EMAIL = "hi@laizeferraz.com";
 export const MAILTO = `mailto:${EMAIL}`;
