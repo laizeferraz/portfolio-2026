@@ -39,7 +39,7 @@ The new portfolio for **Laize Ferraz**, a Frontend Software Engineer on the Suns
   - 100% unit test coverage on the Grok library.
   - 60+ developers taught and mentored.
 - **Contact:**
-  - Email: laizeferraz@gmail.com
+  - Email: hello@laizeferraz.com
   - LinkedIn: https://www.linkedin.com/in/laize-ferraz/
   - GitHub: https://github.com/laizeferraz
 
