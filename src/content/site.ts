@@ -21,7 +21,7 @@ export const TAGLINE =
 export const AVAILABILITY =
   "Available now · Sunshine Coast, QLD · Australian citizen";
 
-/** Her photo in /public. The JSON-LD `image` will reuse it. */
+/** Her full-size photo in /public, for the JSON-LD `image` (search engines want a large one). */
 export const PORTRAIT_SRC = "/portfolio-photo.avif";
 
 export const EMAIL = "hello@laizeferraz.com";

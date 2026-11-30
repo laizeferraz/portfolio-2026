@@ -2,7 +2,7 @@ import {
   AVAILABILITY,
   JOB_TITLE,
   NAME,
-  PORTRAIT_SRC,
+  PORTRAIT_SMALL_SRC,
   TAGLINE,
 } from "@/content/site";
 import { Portrait } from "./Portrait";
@@ -21,7 +21,7 @@ export function SidebarIntro() {
   return (
     <>
       <div className={`flex items-center gap-3.5 ${rise1}`}>
-        <Portrait src={PORTRAIT_SRC} />
+        <Portrait src={PORTRAIT_SMALL_SRC} />
         <p className="font-hand text-greeting font-semibold text-accent-text">
           <span lang="pt">Olá!</span> Hi there,
         </p>
