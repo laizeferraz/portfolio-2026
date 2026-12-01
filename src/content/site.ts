@@ -31,7 +31,7 @@ export const PORTRAIT_SRC = "/portfolio-photo.avif";
  */
 export const PORTRAIT_SMALL_SRC = "/portfolio-photo-small.avif";
 
-export const EMAIL = "hi@laizeferraz.com";
+export const EMAIL = "hello@laizeferraz.com";
 export const MAILTO = `mailto:${EMAIL}`;
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/laize-ferraz/";
