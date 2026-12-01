@@ -421,7 +421,8 @@ Display settings is a signature feature ("These really work — accessibility is
 - Work on **one task at a time**, matching a card on her Notion "MVP Launch Board". Keep each change small enough to review in one sitting.
 - Explain what you changed and why in plain language. Point out any accessibility or performance trade-off, and anywhere you departed from the design.
 - Ask before committing, pushing, deleting files or changing the deploy setup.
-- **Branches and PRs:** branch each task off `dev` (e.g. `feature/<short-name>`) and open its PR against `dev` (`gh pr create --base dev`). Never open a PR against `main` or merge into it.
+- **Branches and PRs:** branch each task off `dev` (e.g. `feature/<short-name>`) and open its PR against `dev` (`gh pr create --base dev`). Laize tests and merges each PR into `dev`.
+- **Releases:** open a release PR from `dev` into `main` (`gh pr create --base main --head dev`) only when Laize asks for one, listing the PRs it ships. Never open one on your own, and never merge into `main`: Laize merges releases.
 - If a request conflicts with this file (for example, it would break WCAG 2.2 AA), say so and suggest an alternative.
 
 ## Definition of done
